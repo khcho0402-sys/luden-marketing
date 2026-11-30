@@ -302,6 +302,15 @@ h2{margin:12px 0 0;font-size:clamp(23px,3vw,33px);line-height:1.34;letter-spacin
 .plan .mo{margin-top:6px;font-size:13px;font-weight:800;color:var(--orange)}
 .plan .ds{margin-top:14px;padding-top:14px;border-top:1px solid var(--line);font-size:13.5px;line-height:1.72;color:#4B5261}
 .plan .ds b{color:var(--ink)}
+.plan .incl{margin:14px 0 0;padding:14px 0 0;border-top:1px solid var(--line);list-style:none;font-size:13.5px;line-height:1.7;color:#4B5261}
+.plan .incl li{position:relative;padding-left:18px;margin-top:6px}
+.plan .incl li:before{content:"✓";position:absolute;left:0;top:-1px;color:var(--orange);font-weight:900;font-size:12px}
+.plan .incl li b{color:var(--ink);font-weight:800}
+.plan .note{margin:12px 0 0;font-size:12px;line-height:1.65;color:var(--muted)}
+.plan .was{margin-top:5px;font-size:12.5px;font-weight:700;color:#6C7280}
+.plan .was s{color:#A8A296;font-weight:600}
+.plan-extra{margin-top:18px;background:#fff;border:1px dashed var(--line-2);border-radius:14px;padding:15px 18px;font-size:12.8px;line-height:1.72;color:#4B5261}
+.plan-extra b{color:var(--navy);font-weight:800}
 @media(max-width:860px){.plans{grid-template-columns:1fr}}
 
 .guarantee{margin-top:26px;background:var(--cream);border:1px solid var(--line-2);border-radius:22px;padding:26px 24px;display:grid;grid-template-columns:132px 1fr;gap:24px;align-items:center}
